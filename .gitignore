@@ -1,0 +1,9 @@
+build/
+dist/
+*.egg-info/
+__pycache__/
+.venv/
+.ast-metrics-cache
+.idea
+# Migration checklist, local only
+todo.md
