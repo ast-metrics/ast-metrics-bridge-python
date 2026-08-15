@@ -69,8 +69,8 @@ repositories therefore stay on the same version number, which is what makes
 `ast-metrics==0.41.1` a promise about the analyzer and not just about the
 wrapper.
 
-There is no PyPI token to look for: the project declares this repository and
-this workflow file as its trusted publisher, so the run authenticates over
+There is no PyPI token to look for: the project declares this repository,
+this workflow file and the `pypi` environment as its trusted publisher, so the run authenticates over
 OIDC. Renaming `publish.yml`, or moving the repository, therefore breaks
 publishing until the trusted publisher is updated on pypi.org.
 

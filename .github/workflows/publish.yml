@@ -16,6 +16,11 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # The trusted publisher on PyPI is bound to this environment name, on top
+    # of the repository and the workflow file: an OIDC token minted from any
+    # other job cannot publish. Renaming it here without renaming it on
+    # pypi.org breaks publishing.
+    environment: pypi
     steps:
       - uses: actions/checkout@v5
 
@@ -90,7 +95,7 @@ jobs:
 
       # No token anywhere: PyPI authenticates this run through OIDC, against
       # the trusted publisher declared on the project (this repository, this
-      # workflow file). Provenance attestations come with it, without asking.
+      # workflow file, the `pypi` environment). Provenance attestations come with it, without asking.
       - name: Publish
         if: steps.registry.outputs.published == 'false'
         uses: pypa/gh-action-pypi-publish@release/v1
