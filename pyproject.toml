@@ -9,7 +9,7 @@ name = "ast-metrics"
 # and not just about the wrapper. The release pipeline of
 # ast-metrics/ast-metrics rewrites this line on every release: keep the shape
 # `version = "X.Y.Z"`.
-version = "0.43.1"
+version = "0.44.0"
 description = "AST Metrics bridge for Python: multi-language maintainability metrics, installable with pip and runnable with pipx"
 readme = "README.md"
 license = { text = "MIT" }
