@@ -22,9 +22,9 @@ jobs:
     # pypi.org breaks publishing.
     environment: pypi
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.13"
 
@@ -98,4 +98,4 @@ jobs:
       # workflow file, the `pypi` environment). Provenance attestations come with it, without asking.
       - name: Publish
         if: steps.registry.outputs.published == 'false'
-        uses: pypa/gh-action-pypi-publish@release/v1
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
